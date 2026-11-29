@@ -1,2 +1,3 @@
 [build]
-  publish = "."
+  command = "mkdir -p dist && cat catalogo/parte-*.txt > dist/index.html"
+  publish = "dist"
